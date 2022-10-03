@@ -20,11 +20,11 @@ TeamsJS logging leverages the popular [debug](https://www.npmjs.com/package/debu
 
 Logging should now be enabled for the TeamsJS library. You can most easily see this logging by typing "teamsjs:" into the "Filter" box on the "Console" tab, e.g.
 
-![image](https://user-images.githubusercontent.com/36546967/193637207-8ed0854f-be5b-46e5-8f3e-f35924e255e3.png)
+![screenshot of filter textbox](https://user-images.githubusercontent.com/36546967/193637207-8ed0854f-be5b-46e5-8f3e-f35924e255e3.png)
 
 You can confirm by looking for logs in the debug console, e.g.,
 
-![image](https://user-images.githubusercontent.com/36546967/193637295-829c1c48-f71a-4c61-a368-cbfbbce36bc8.png)
+![screenshot of sample log statements](https://user-images.githubusercontent.com/36546967/193637295-829c1c48-f71a-4c61-a368-cbfbbce36bc8.png)
 
 These logs are only available in your browser's console; they aren't saved or published anywhere.
 
