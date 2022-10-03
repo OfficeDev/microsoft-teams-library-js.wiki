@@ -114,7 +114,7 @@ export function getFoo(): Promise<Foo>
 
 ## Add Unit Tests
 
-All new functionality requires unit test coverage. Please review the [unit test guidelines](unittesting.md).
+All new functionality requires unit test coverage. Please review the [unit test guidelines](https://github.com/OfficeDev/microsoft-teams-library-js/wiki/Unit-Test-Guidelines).
 
 ## Documentation
 
