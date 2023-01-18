@@ -25,11 +25,11 @@ Since hosts must support all functionality in a capability to declare it as "sup
 
 Since developing new capabilties necessitates some amount of iteration and support rollout time, new capabilities (and their functions) still under development should be TSDoc tagged with the [@beta](https://tsdoc.org/pages/tags/beta/) tag. This ensures that potential consumers are aware that any and all functionality in that capability can change in the future and that they should not use it in production apps.
 
-It is **strongly** discouraged that private capabilities be used for this purpose. Develop new capabilities in the public space with [@beta](https://tsdoc.org/pages/tags/beta/) tags.
+It is **strongly** discouraged that private capabilities be used for this purpose. Develop new capabilities in the [public folder](https://github.com/OfficeDev/microsoft-teams-library-js/tree/main/packages/teams-js/src/public) with [@beta](https://typedoc.org/tags/beta/) tags. By default, public facing documentation will be automatically generated for all exported namespaces and functions in the public folder. If under development functionality is not yet ready for consumers to use, use the [@hidden](https://typedoc.org/tags/hidden/) tag to prevent documentation from being auto-generated. **Even things marked with @hidden should be correctly and thoroughly documented.**
 
 ## Private APIs
 
-Private APIs are **strongly** discouraged and any new functionality or pull request that adds/modifies a private API will be heavily scrutinized.
+Private APIs are APIs that exist in the [private folder](https://github.com/OfficeDev/microsoft-teams-library-js/tree/main/packages/teams-js/src/private) and use the [@internal](https://typedoc.org/tags/internal/) tag. There are no private APIs in the public folder. Any capability or function in the public folder is either public or under development to become public. Private APIs are **strongly** discouraged and any new functionality or pull request that adds/modifies a private API will be heavily scrutinized. All private APIs should be decorated with the [@internal](https://typedoc.org/tags/internal/) tag, which signifies that the function in question should only be used by Microsoft developers and applications. We do not support or guarantee any functionality of these functions when called outside of those parameters.
 
 ## Adding an API that utilizes version checks for compatibility
 
