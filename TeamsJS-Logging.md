@@ -26,7 +26,7 @@ You can confirm by looking for logs in the debug console, e.g.,
 
 ![screenshot of sample log statements](https://user-images.githubusercontent.com/36546967/193637295-829c1c48-f71a-4c61-a368-cbfbbce36bc8.png)
 
-These logs are only available in your browser's console; they aren't saved or published anywhere.
+These logs are only available in your browser's console; they aren't saved or published anywhere. If you want to share the logs with someone, you can right-click in the log window and choose "Save As."
 
 **If you choose share your logs, please ensure you don't share any personal or security information like usernames or token values.**
 
