@@ -16,7 +16,9 @@ Official releases and beta releases are both published to [the npm feed](https:/
 
 ## CDN
 Both official and beta releases are published to the CDN, but in different locations. Official releases always live at a URL like this:
-`https://res.cdn.office.net/teams-js/<VERSION NUMBER>/js/MicrosoftTeams.min.js`.
+```
+https://res.cdn.office.net/teams-js/<VERSION NUMBER>/js/MicrosoftTeams.min.js
+```
 You can find the URL for a particular official version in the `README` for that version (which is shown on the npm page for the version). E.g., for 2.18.0, the `README` shows:
 ```
 <script
@@ -26,9 +28,13 @@ You can find the URL for a particular official version in the `README` for that 
 ></script>
 ```
 Beta releases are only published to the sdf CDN endpoint, which has a slightly different URL:
-`https://res-sdf.cdn.office.net/teams-js/<BETA VERSION NUMBER>/js/MicrosoftTeams.min.js`
+```
+https://res-sdf.cdn.office.net/teams-js/<BETA VERSION NUMBER>/js/MicrosoftTeams.min.js
+```
 For example, beta release 2.19.0-beta.1 is located here:
-`https://res-sdf.cdn.office.net/teams-js/2.19.0-beta.1/js/MicrosoftTeams.min.js`
+```
+https://res-sdf.cdn.office.net/teams-js/2.19.0-beta.1/js/MicrosoftTeams.min.js
+```
 Since the `README` is not updated for beta releases, you will have to hand-craft the CDN URL for them using the pattern shown above.
 
 # How do I know which release my teamsjs change is in?
