@@ -1,6 +1,6 @@
 # Release Cadence
 ## Official Releases
-The goal is that official releases happen monthly on the first Wednesday of each month.
+The goal is that official releases happen monthly on the first Wednesday (Pacific Time) of each month.
 
 ## Beta releases
 Beta versions are published weekly on all Wednesdays where there is not an official release.
@@ -30,3 +30,6 @@ Beta releases are only published to the sdf CDN endpoint, which has a slightly d
 For example, beta release 2.19.0-beta.1 is located here:
 `https://res-sdf.cdn.office.net/teams-js/2.19.0-beta.1/js/MicrosoftTeams.min.js`
 Since the `README` is not updated for beta releases, you will have to hand-craft the CDN URL for them using the pattern shown above.
+
+# How do I know which release my teamsjs change is in?
+Your change will be in the next release that occurs after your change has been committed. For example, if you committed your change to the main branch on Tuesday of the last week of the month, it will first appear in the beta release the next day (Wednesday) and then appear in the official release on the following week's Wednesday (first week of the month).
