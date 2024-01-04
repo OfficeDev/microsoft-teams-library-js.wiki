@@ -33,3 +33,6 @@ Since the `README` is not updated for beta releases, you will have to hand-craft
 
 # How do I know which release my teamsjs change is in?
 Your change will be in the next release that occurs after your change has been committed. For example, if you committed your change to the main branch on Tuesday of the last week of the month, it will first appear in the beta release the next day (Wednesday) and then appear in the official release on the following week's Wednesday (first week of the month).
+
+# Versioning
+You may also be interested in this page which describes how releases are versioned.
