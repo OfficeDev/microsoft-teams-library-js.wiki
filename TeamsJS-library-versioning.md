@@ -31,6 +31,6 @@ The beta version will be dependent on the current beta version and the expected 
 ## Example
 If the current beta version is 2.0.0-beta.7, and `beachball bump`​ (at time of writing) predicts the next version is 2.1.0 because the highest order change type in the change files is MINOR, the next beta release would be 2.1.0-beta.0. If the current beta version is 2.1.0-beta.0 and the next version is 2.1.0, then the next beta release would be 2.1.0-beta.1. 
 
-# See also:
+# See also
 [TeamsJS Releases](https://github.com/OfficeDev/microsoft-teams-library-js/wiki/TeamsJS-Releases)
 
