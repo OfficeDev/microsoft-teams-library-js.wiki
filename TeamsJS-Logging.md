@@ -12,7 +12,7 @@ TeamsJS logging leverages the popular [debug](https://www.npmjs.com/package/debu
 
 3. On the "Console" tab, in the first dropdown ("JavaScript context"), choose the domain that your app is on.
 
-4. At the console prompt at the bottom, run this command: `localStorage.debug = 'teamsJs.*';` This enables the TeamsJS logging category.
+4. At the console prompt at the bottom, run this command: `localStorage.debug = 'teamsJs.*';` This enables the TeamsJs logging category. Note that this is case-sensitive, so it must be exactly `teamsJs` and **not** `teamsjs` or `teamsJS` or `TeamsJs`.
 
 5. Click on the "Log Level" dropdown and ensure "Verbose" is checked (it will probably be set to "Default levels"). All TeamsJs log statements are currently written at Verbose.
 
