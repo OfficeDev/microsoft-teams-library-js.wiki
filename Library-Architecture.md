@@ -8,7 +8,7 @@ The concept of a "capability" has been defined to organize APIs and provide a ho
 
 A capability is a logical grouping of APIs that provide similar functionality. A host supports a given capability _only if_ it supports all the APIs defined within that capability. Hosts **cannot** partially implement a capability. Capabilities can be feature or content-based, such as `mail`, `calendar`, `chat`, `dialog`, `authentication`, etc., but there may also be capabilities for application types such as `pages`, or other potential groups not yet anticipated.
 
-In teams-js, APIs are defined as functions in a JavaScript namespace whose name matches their required capability. If an app is running in a host that supports the `calendar` capability, then the app can safely call APIs such as `calendar.openCalendarItem` (as well as other calendar-related APIs defined in the namespace). Meanwhile, if an app attempts to call an API that's not supported in that host, the API will throw an exception.
+In teams-js, APIs are defined as functions in a JavaScript module whose name matches their required capability. If an app is running in a host that supports the `calendar` capability, then the app can safely call APIs such as `calendar.openCalendarItem` (as well as other calendar-related APIs defined in the module). Meanwhile, if an app attempts to call an API that's not supported in that host, the API will throw an exception.
 
 There are two ways for an app to take a dependency on a given capability:
 
@@ -17,7 +17,7 @@ There are two ways for an app to take a dependency on a given capability:
 
 ### Subcapabilities
 
-A subcapability is a child namespace of an existing capability namespace (for example, `pages.tabs`: `tabs` is a subcapability within the `pages` capability). Subcapabilities can only be supported if their parent capability is supported. However, the reverse is not true. A host can choose to support only the _parent capability_ without supporting all _subcapabilities_. For example, Outlook may support `pages` but NOT `pages.tabs`. However, if Outlook supports `pages.tabs` it MUST support `pages`. This can make it easier to add new host-specific functionality to common capabilities.
+A subcapability is a child module of an existing capability module (for example, `pages.tabs`: `tabs` is a subcapability within the `pages` capability). Subcapabilities can only be supported if their parent capability is supported. However, the reverse is not true. A host can choose to support only the _parent capability_ without supporting all _subcapabilities_. For example, Outlook may support `pages` but NOT `pages.tabs`. However, if Outlook supports `pages.tabs` it MUST support `pages`. This can make it easier to add new host-specific functionality to common capabilities.
 
 ## Compatiblity and capabilities under development
 
@@ -25,7 +25,7 @@ Since hosts must support all functionality in a capability to declare it as "sup
 
 Since developing new capabilties necessitates some amount of iteration and support rollout time, new capabilities (and their functions) still under development should be TSDoc tagged with the [@beta](https://tsdoc.org/pages/tags/beta/) tag. This ensures that potential consumers are aware that any and all functionality in that capability can change in the future and that they should not use it in production apps.
 
-It is **strongly** discouraged that private capabilities be used for this purpose. Develop new capabilities in the [public folder](https://github.com/OfficeDev/microsoft-teams-library-js/tree/main/packages/teams-js/src/public) with [@beta](https://typedoc.org/tags/beta/) tags. By default, public facing documentation will be automatically generated for all exported namespaces and functions in the public folder. If under development functionality is not yet ready for consumers to use, use the [@hidden](https://typedoc.org/tags/hidden/) tag to prevent documentation from being auto-generated. **Even things marked with @hidden should be correctly and thoroughly documented.**
+It is **strongly** discouraged that private capabilities be used for this purpose. Develop new capabilities in the [public folder](https://github.com/OfficeDev/microsoft-teams-library-js/tree/main/packages/teams-js/src/public) with [@beta](https://typedoc.org/tags/beta/) tags. By default, public facing documentation will be automatically generated for all exported modules and functions in the public folder. If under development functionality is not yet ready for consumers to use, use the [@hidden](https://typedoc.org/tags/hidden/) tag to prevent documentation from being auto-generated. **Even things marked with @hidden should be correctly and thoroughly documented.**
 
 ## Private APIs
 
