@@ -17,7 +17,7 @@ There are two ways for an app to take a dependency on a given capability:
 
 ### Subcapabilities
 
-A subcapability is a child module of an existing capability module (for example, `pages.tabs`: `tabs` is a subcapability within the `pages` capability). Subcapabilities can only be supported if their parent capability is supported. However, the reverse is not true. A host can choose to support only the _parent capability_ without supporting all _subcapabilities_. For example, Outlook may support `pages` but NOT `pages.tabs`. However, if Outlook supports `pages.tabs` it MUST support `pages`. This can make it easier to add new host-specific functionality to common capabilities.
+A subcapability is a child module of an existing capability module (for example, `pages.tabs`: `tabs` is a subcapability within the `pages` capability). Subcapabilities can only be supported if their parent capability is supported. However, the reverse is not true. A host can choose to support only the _parent capability_ without supporting all _subcapabilities_. For example, Outlook may support `pages` but NOT `pages.tabs`. However, if Outlook supports `pages.tabs` it MUST support `pages`. This can make it easier to add new host-specific functionality to common capabilities. Each subcapability exists as its own module that is imported and then re-exported by the parent module.
 
 ## Compatiblity and capabilities under development
 
